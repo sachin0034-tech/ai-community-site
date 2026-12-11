@@ -24,6 +24,16 @@ export const BonusSection = (): JSX.Element => {
       description:
         "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
     },
+    {
+      title: "AI Metrics & Evaluation: Define success for AI-powered products",
+      description:
+        "Learn to choose the right metrics for AI features, from model quality and evals to user adoption and business impact, and explain those trade-offs clearly in interviews.",
+    },
+    {
+      title: "Mock Interviews & Feedback: Practice under real interview conditions",
+      description:
+        "Run timed mock interviews across product sense, execution, and AI strategy rounds, then get structured feedback so you know exactly what to sharpen before the real thing.",
+    },
   ];
 
   return (
