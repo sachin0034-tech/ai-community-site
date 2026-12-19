@@ -7,22 +7,32 @@ export const BonusSection = (): JSX.Element => {
     {
       title: "AI PM Interview Fundamentals: What top companies really look for",
       description:
-        "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
+        "Break down how AI PM interview loops work at top companies, what each round is really testing, and the signals interviewers look for, so you know exactly where to focus your prep.",
     },
     {
       title: "Case Study Mastery: Nail product, execution, and AI strategy rounds",
       description:
-        "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
+        "Work through real product sense, execution, and AI strategy cases with a repeatable framework, so you can structure ambiguous problems, make clear trade-offs, and defend your decisions under pressure.",
     },
     {
       title: "Build + Talk Projects: How to showcase AI product work in interviews",
       description:
-        "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
+        "Build a GenAI or agentic AI project, then learn to present it as a crisp interview story that covers the problem, your decisions, the metrics, and what you would do next.",
     },
     {
       title: "Prompting & Agentic Thinking: Demonstrate technical AI fluency confidently",
       description:
-        "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
+        "Get hands-on with prompting, evaluations, and agent workflows, so you can discuss models, limitations, and system design with engineers and interviewers without hesitation.",
+    },
+    {
+      title: "Positioning & Profile Strategy: Reframe your experience for AI PM roles",
+      description:
+        "Identify the AI PM roles where you have the highest chance of success, then rework your CV, LinkedIn, and portfolio with detailed feedback so your past experience clearly signals AI PM fit to recruiters and hiring managers.",
+    },
+    {
+      title: "Mock Interviews & Storytelling: Turn your prep into a repeatable routine",
+      description:
+        "Practice in live mock interviews with feedback, sharpen the stories that show your impact, and leave with a day-by-day game plan to keep your interview readiness high before, during, and after the Bootcamp.",
     },
   ];
 
